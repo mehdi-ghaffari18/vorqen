@@ -14,3 +14,9 @@ scratch_*.py
 # Python cache
 __pycache__/
 *.pyc
+*.bak
+*.bak_*
+bandit_report*.txt
+vorqen_dump.txt
+vorqen_review_01.txt
+0
