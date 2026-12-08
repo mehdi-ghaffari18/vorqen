@@ -1,0 +1,16 @@
+# Secrets and local data
+data/
+*.key
+.env
+
+# Databases
+*.db
+*.sqlite
+
+# Local backups and scratch files
+backups/
+scratch_*.py
+
+# Python cache
+__pycache__/
+*.pyc
