@@ -21,3 +21,4 @@ A useful report should include:
 Only test systems and environments for which you have explicit authorization. Do not access, modify, or disclose other users' data.
 
 VORQEN is an early-stage project. Private reporting does not imply that a finding has been independently verified or that a fix is guaranteed.
+
